@@ -93,3 +93,39 @@ Relationships:
 - Course has many Enrolments
 - Enrolment belongs to Student and Course
 
+## ER Diagram
+```mermaid
+erDiagram
+  STUDENTS ||--o{ ENROLMENTS : "has many"
+  COURSES ||--o{ ENROLMENTS : "has many"
+
+  STUDENTS {
+    bigint id PK
+    string name
+    string student_id UK
+    datetime created_at
+    datetime updated_at
+  }
+
+  COURSES {
+    bigint id PK
+    string title
+    string code UK
+    datetime created_at
+    datetime updated_at
+  }
+
+  ENROLMENTS {
+    bigint id PK
+    bigint student_id FK
+    bigint course_id FK
+    datetime created_at
+    datetime updated_at
+  }
+```
+
+Notes:
+- `students.student_id` is unique.
+- `courses.code` is unique.
+- Each pair `(student_id, course_id)` in `enrolments` is unique.
+- Deleting a student or course removes related enrolments.
