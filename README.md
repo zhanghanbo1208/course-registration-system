@@ -1,1 +1,74 @@
-# course-registration-system
+\# Course Registration System
+
+
+
+A full-stack course registration application built with Ruby on Rails backend and React frontend.
+
+
+
+\## Features
+
+\- Manage students: create, view, edit and delete
+
+\- Manage courses: create, view, edit and delete
+
+\- Manage enrolments: create, view, edit and delete
+
+\- RESTful JSON API backend
+
+\- React client with list, detail, create and edit pages
+
+
+
+\## Project Structure
+
+\- `backend/` — Ruby on Rails API, models, controllers, migrations and routes
+
+\- `frontend/` — React application, pages and API request module
+
+
+
+\## Backend Setup
+
+1\. Open terminal in `backend`
+
+2\. Run `bundle install`
+
+3\. Run `rails db:create`
+
+4\. Run `rails db:migrate`
+
+5\. Run `rails db:seed`
+
+6\. Run `rails server`
+
+7\. Backend runs at `http://localhost:3000`
+
+
+
+\## Frontend Setup
+
+1\. Open terminal in `frontend`
+
+2\. Run `npm install`
+
+3\. Run `npm start`
+
+4\. Frontend runs at `http://localhost:3001`
+
+
+
+\## API Endpoints
+
+\- `/students`
+
+\- `/courses`
+
+\- `/enrolments`
+
+
+
+\## Notes
+
+The code for both backend and frontend is complete. Local runtime testing is limited by the installed Ruby environment.
+
