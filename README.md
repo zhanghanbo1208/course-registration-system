@@ -72,3 +72,24 @@ A full-stack course registration application built with Ruby on Rails backend an
 
 The code for both backend and frontend is complete. Local runtime testing is limited by the installed Ruby environment.
 
+## Tests
+
+Backend:
+cd backend
+rspec
+
+Frontend:
+cd frontend
+npm test
+
+## ER Diagram
+
+- Student: id, name, email, created_at, updated_at
+- Course: id, title, code, created_at, updated_at
+- Enrolment: id, student_id, course_id, created_at, updated_at
+
+Relationships:
+- Student has many Enrolments
+- Course has many Enrolments
+- Enrolment belongs to Student and Course
+
